@@ -1,0 +1,176 @@
+{
+  "store": {
+    "name": "Піца «Смакота»",
+    "address": "м. Київ, вул. Прикладна, 1",
+    "hours": "Щодня 10:00–21:00",
+    "phone": "",
+    "coords": ""
+  },
+  "pizzas": [
+    {
+      "id": "amerikana",
+      "name": "Американа",
+      "weight": 450,
+      "price": 139,
+      "ingredients": "Соус томатний з базиліком, сир, цибуля ріпчаста, філе куряче копчене, салямі, кукурудза, соус барбекю",
+      "color": "#e2452f",
+      "image": "/img/amerikana.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "francesca",
+      "name": "Франческа",
+      "weight": 450,
+      "price": 139,
+      "ingredients": "Соус томатний з базиліком, шинка, салямі, сир",
+      "color": "#d8452f",
+      "image": "/img/francesca.webp",
+      "group": "Піца",
+      "promo": {
+        "price": 99,
+        "from": "2026-12-18",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "id": "pepperoni",
+      "name": "Пепероні",
+      "weight": 450,
+      "price": 139,
+      "ingredients": "Соус томатний з базиліком, сир, ковбаса пепероні, томати",
+      "color": "#c2392a",
+      "image": "/img/pepperoni.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "barbecue",
+      "name": "Барбекю",
+      "weight": 450,
+      "price": 149,
+      "ingredients": "Соус барбекю, салямі, пепероні, цибуля ріпчаста, ковбаски мисливські",
+      "color": "#b5541f",
+      "image": "/img/barbecue.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "carbonara",
+      "name": "Карбонара",
+      "weight": 450,
+      "price": 149,
+      "ingredients": "Соус часниковий, ковбаски мисливські, сир, бекон, балик, гриби печериці свіжі, томати, пармезан",
+      "color": "#c9a227",
+      "image": "/img/carbonara.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "meat",
+      "name": "М'ясна",
+      "weight": 450,
+      "price": 149,
+      "ingredients": "Соус часниковий, ковбаски мисливські, філе куряче варене, салямі, кукурудза",
+      "color": "#8f3b2a",
+      "image": "/img/meat.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "caesar",
+      "name": "Цезар",
+      "weight": 450,
+      "price": 149,
+      "ingredients": "Соус цезар, куряче філе варене, сир, куряче філе копчене, печериці свіжі, томати",
+      "color": "#5f8f3a",
+      "image": "/img/caesar.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "munich",
+      "name": "Мюнхенська",
+      "weight": 450,
+      "price": 149,
+      "ingredients": "Соус томатний з базиліком, сир, ковбаски мисливські, салямі, огірок маринований, кукурудза",
+      "color": "#7a5a2e",
+      "image": "/img/munich.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "hunter",
+      "name": "Мисливська",
+      "weight": 450,
+      "price": 149,
+      "ingredients": "Соус томатний з базиліком, сир, ковбаски мисливські, пепероні, салямі, томати",
+      "color": "#94402e",
+      "image": "/img/hunter.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "hawaiian",
+      "name": "Гавайська",
+      "weight": 450,
+      "price": 159,
+      "ingredients": "Соус томатний, філе куряче варене, ананас, сир, томати",
+      "color": "#d98a1f",
+      "image": "/img/hawaiian.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "spicy",
+      "name": "Гостра",
+      "weight": 450,
+      "price": 159,
+      "ingredients": "Соус томатний, томати, шинка свиняча, ковбаски мисливські, перець гострий",
+      "color": "#b02121",
+      "image": "/img/spicy.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "four-cheeses",
+      "name": "Чотири сири",
+      "weight": 450,
+      "price": 159,
+      "ingredients": "Соус сирний, сир твердий, моцарела міні, сир з пліснявою, сир пармезан",
+      "color": "#e0b84a",
+      "image": "/img/four-cheeses.webp",
+      "group": "Піца"
+    },
+    {
+      "id": "calzone-hunter",
+      "name": "Кальцоне мисливська",
+      "weight": 250,
+      "price": 79.99,
+      "ingredients": "Соус томатний, сир твердий, ковбаски мисливські, томати свіжі, огірки мариновані, цибуля ріпчаста свіжа",
+      "color": "#c98a2b",
+      "group": "Кальцоне",
+      "image": "/img/calzone-hunter.webp"
+    },
+    {
+      "id": "calzone-cheese",
+      "name": "Кальцоне сирна",
+      "weight": 250,
+      "price": 79.99,
+      "ingredients": "Моцарела, сир твердий, сир з блакитною пліснявою, сир Грана Падано",
+      "color": "#d9b24a",
+      "group": "Кальцоне",
+      "image": "/img/calzone-cheese.webp"
+    },
+    {
+      "id": "calzone-meat",
+      "name": "Кальцоне м'ясна",
+      "weight": 250,
+      "price": 79.99,
+      "ingredients": "Білий соус, сир моцарела, ковбаса варено-копчена, ковбаски мисливські, філе куряче копчене, балик свинячий, крем-сир вершковий, перець зелений Пеперончіні в розсолі",
+      "color": "#a45a3a",
+      "group": "Кальцоне",
+      "image": "/img/calzone-meat.webp"
+    },
+    {
+      "id": "khachapuri",
+      "name": "Хачапурі По-аджарськи",
+      "weight": 500,
+      "price": 139.9,
+      "ingredients": "Тісто дріжджове, сир Бринза, сир моцарела, масло вершкове, яйце",
+      "color": "#e0b24a",
+      "group": "Хачапурі",
+      "image": "/img/khachapuri.webp"
+    }
+  ]
+}

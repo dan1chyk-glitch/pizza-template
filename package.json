@@ -1,0 +1,12 @@
+{
+  "name": "pizza-order-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Веб-замовлення піци (самовивіз) — меню, кошик, API замовлень і Telegram-сповіщення",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
